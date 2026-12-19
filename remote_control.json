@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "message": "برجاء التواصل مع الإدارة لتجديد الاشتراك",
-  "admin_pass": "1234",
-  "profit_pass": "9999",
+  "admin_pass": "Ee654123",
+  "profit_pass": "100200",
   "permissions": {
     "allow_profits": true,
     "allow_inventory": true,
