@@ -173,7 +173,7 @@
       </div>
 
       <form onsubmit="login(event)" style="display:flex; flex-direction:column; gap:12px;">
-        <div class="field"><label>اسم المستخدم</label><input id="loginUser" type="text" value="admin" required /></div>
+        <div class="field"><label>اسم المستخدم</label><input id="loginUser" type="text" value="ibrahim" required /></div>
         <div class="field"><label>كلمة المرور</label><input id="loginPass" type="password" required /></div>
         <label style="display:flex; align-items:center; gap:8px; font-size:12px; cursor:pointer;" class="muted">
           <input id="loginRemember" type="checkbox" checked style="width:auto;" /> تذكر الجلسة على هذا الجهاز
@@ -671,7 +671,7 @@
       const u = document.getElementById('loginUser').value.trim();
       const p = document.getElementById('loginPass').value.trim();
       const rem = document.getElementById('loginRemember').checked;
-      if (u === 'admin' && p === remoteConfig.admin_pass) {
+      if (u === 'ibrahim' && p === remoteConfig.admin_pass) {
         if (rem) localStorage.setItem(AUTH_KEY, '1'); else sessionStorage.setItem(AUTH_KEY, '1');
         document.getElementById('loginErr').classList.add('hidden');
         checkAuth(); renderAll(); toast('مرحباً بك');
